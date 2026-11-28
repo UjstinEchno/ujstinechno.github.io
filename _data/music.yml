@@ -1,0 +1,25 @@
+# One entry per row in the MUSIC section, in display order.
+#
+#   title    release name
+#   label    middle column
+#   catalog  right column
+#   url      where the row links to
+#   cover    file in assets/img/ shown on hover (optional)
+
+- title: "Little Funky Son"
+  label: "Reserve Matinee"
+  catalog: "RM056"
+  url: https://reservematinee.bandcamp.com/album/little-funky-son
+  cover: cover-little-funky-son.jpg
+
+- title: "Bineal Ponk"
+  label: "Clam Pressure"
+  catalog: "CLAM011"
+  url: https://clam-pressure.bandcamp.com/album/clam011-bineal-ponk
+  cover: cover-bineal-ponk.jpg
+
+- title: "Hard 'n Hollow"
+  label: "Expressionless"
+  catalog: "eo.10"
+  url: https://expressionless.bandcamp.com/album/hard-n-hollow
+  cover: cover-hard-n-hollow.jpg

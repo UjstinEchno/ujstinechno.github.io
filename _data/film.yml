@@ -1,0 +1,87 @@
+# One entry per row in the FILM section, in display order.
+#
+#   title    shown in quotes
+#   credit   the middle column (director — company)
+#   role     the right column
+#   poster   file in assets/img/ shown on hover (optional)
+#   laurels  files in assets/laurel/ shown beside the title (optional)
+#            set `invert: true` on white-on-transparent laurels so they
+#            display black (they flip back to white on the red hover state)
+
+- title: "Anything That Moves"
+  credit: "Dir. Alex Phillips — Vinegar Syndrome"
+  role: "Supervising Sound Editor & Re-Recording Mixer"
+  poster: poster-anything-that-moves.jpg
+  laurels:
+    - src: laurel-atm-sitges-2025-black.png
+      alt: "Sitges Film Festival 2025"
+    - src: laurel-atm-nnff-2025-white.png
+      alt: "NNFF 2025"
+      invert: true
+
+- title: "Tahara"
+  credit: "Dir. Olivia Peace — Film Movement"
+  role: "Supervising Sound Editor"
+  poster: poster-tahara.jpg
+  laurels:
+    - src: laurel-againstreality-tiff-2022-white.png
+      alt: "Toronto International Film Festival"
+      invert: true
+    - src: laurel-tahara-slamdance-2022-white.png
+      alt: "Slamdance 2022"
+      invert: true
+
+- title: "Flail"
+  credit: "Dir. Ben Gauthier - Sundance"
+  role: "Composer, Sound Designer & Re-Recording Mixer"
+  poster: poster-flail.jpg
+  laurels:
+    - src: laurel-flail-sundance-24-white.png
+      alt: "Sundance Film Festival 2024"
+      invert: true
+
+- title: "The Threshing"
+  credit: "Dir. Sean Mannion — Yellow Veil"
+  role: "Composer, Supervising Sound Editor & Re-Recording Mixer"
+  poster: poster-threshing.jpg
+  laurels:
+    - src: laurel-threshing-sxsw-25-white.png
+      alt: "SXSW 2025"
+      invert: true
+
+- title: "Against Reality"
+  credit: "Dir. Olivia Peace — Arte"
+  role: "Sound Designer & Composer"
+  poster: poster-against-reality.jpg
+  laurels:
+    - src: laurel-againstreality-ampas-gold-2022.png
+      alt: "Student Academy Award Gold 2022"
+    - src: laurel-againstreality-tiff-2022-white.png
+      alt: "Toronto International Film Festival 2022"
+      invert: true
+    - src: laurel-againstreality-annarbor-2023-white.png
+      alt: "Ann Arbor Film Festival 2023"
+      invert: true
+
+- title: "Hold Me Close"
+  credit: "Dir. Aurora Brachman & Latajh Weaver — Sundance"
+  role: "Sound Designer & Re-Recording Mixer"
+  poster: poster-hold-me-close.jpg
+  laurels:
+    - src: laurel-flail-sundance-24-white.png
+      alt: "Sundance Film Festival 2024"
+      invert: true
+
+- title: "Debaters"
+  credit: "Dir. Alex Heller — Sundance"
+  role: "Sound Designer & Re-Recording Mixer"
+  poster: poster-debaters.jpg
+  laurels:
+    - src: laurel-flail-sundance-24-white.png
+      alt: "Sundance Film Festival 2024"
+      invert: true
+
+- title: "Dream Team: Birth of the Modern Athlete"
+  credit: "Dir. The Malloys — Paramount"
+  role: "Composer"
+  poster: poster-dream-team.jpg

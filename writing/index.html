@@ -1,0 +1,32 @@
+---
+layout: default
+title: Writing
+---
+<header class="page-title">
+  <h1>Writing</h1>
+  <p>Short notes and longer essays.</p>
+</header>
+
+{% for post in site.posts %}
+<article class="entry">
+  <div class="entry-main">
+    <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {% if post.type == "essay" %}
+      <p class="entry-excerpt">{{ post.summary | default: post.excerpt | strip_html | strip_newlines | truncatewords: 45 }}</p>
+      <a class="entry-more" href="{{ post.url | relative_url }}">Read essay →</a>
+    {% else %}
+      <div class="prose">{{ post.content }}</div>
+    {% endif %}
+  </div>
+  <div class="entry-side">
+    {{ post.date | date: "%-d %B %Y" }}
+    <span class="entry-type">{{ post.type }}</span>
+  </div>
+</article>
+{% else %}
+<div class="hit-empty">Nothing here yet.</div>
+{% endfor %}
+
+<nav class="post-nav">
+  <a href="{{ '/' | relative_url }}">← Home</a>
+</nav>

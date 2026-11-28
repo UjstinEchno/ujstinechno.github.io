@@ -1,0 +1,31 @@
+title: Justin Enoch
+description: Sound designer, composer, and interdisciplinary artist based in Los Angeles.
+
+# Custom domain is set by the CNAME file in the repo root, so baseurl stays empty.
+# (If you ever preview this in a separate "test" repo, set baseurl to "/that-repo-name".)
+url: "https://ujstinechno.com"
+baseurl: ""
+
+# Contact details used by the sidebar and footer
+email: justin@post-mambo.com
+instagram: https://www.instagram.com/romanian_soundbath/
+
+markdown: kramdown
+permalink: /writing/:title/
+
+# Every file in _posts/ gets the post layout and is a "note" unless it says otherwise
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      type: note
+
+# Files that live in the repo but should not be published as pages
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="post">
+
+  <header class="post-header">
+    <div class="post-meta">{{ page.date | date: "%-d %B %Y" }} · {{ page.type | capitalize }}</div>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+  </header>
+
+  <div class="post-body prose">
+    {{ content }}
+  </div>
+
+  <nav class="post-nav">
+    <a href="{{ '/writing/' | relative_url }}">← All writing</a>
+  </nav>
+
+</article>
